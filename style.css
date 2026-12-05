@@ -1,0 +1,314 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: rgb(250, 250, 250);
+  color: rgb(40, 40, 40);
+}
+
+h2.section-title {
+  text-align: center;
+  margin: 0 0 30px 0;
+  font-size: 32px;
+}
+
+header {
+  background-color: rgb(20, 20, 20);
+  padding: 15px 40px;
+}
+
+header.center-header {
+  text-align: center;
+}
+
+#header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#logo {
+  margin: 0;
+  font-size: 28px;
+  color: rgb(255, 255, 255);
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 16px;
+}
+
+nav a.active {
+  color: rgb(255, 193, 7);
+}
+
+nav span {
+  color: rgb(255, 255, 255);
+  margin-left: 25px;
+  font-size: 16px;
+}
+
+#hero {
+  background-image: url('images/kouji-tsuru-5nN4fcLYPgY-unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 450px;
+}
+
+#hero-overlay {
+  background-color: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#hero-overlay h2 {
+  margin: 0;
+  font-size: 48px;
+  color: rgb(255, 255, 255);
+}
+
+#hero-overlay p {
+  font-size: 20px;
+  color: rgb(230, 230, 230);
+  margin: 15px 0 25px 0;
+}
+
+#categories {
+  padding: 50px 40px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.category-box {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(220, 220, 220);
+  border-radius: 8px;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.category-box img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.category-box h3 {
+  margin: 15px 0 5px 0;
+}
+
+.category-box p {
+  margin: 0;
+  color: rgb(100, 100, 100);
+}
+
+#featured {
+  padding: 50px 40px;
+  background-color: rgb(238, 238, 238);
+}
+
+#products {
+  padding: 50px 40px;
+}
+
+#products h2 {
+  text-align: center;
+  margin: 0 0 30px 0;
+  font-size: 32px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product-box {
+  background-color: rgb(255, 255, 255);
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+.product-box img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.product-box h3 {
+  margin: 12px 0 5px 0;
+  font-size: 18px;
+}
+
+.price {
+  margin: 0 0 12px 0;
+  color: rgb(200, 30, 30);
+  font-weight: bold;
+}
+
+.buy-button {
+  background-color: rgb(20, 20, 20);
+  color: rgb(255, 255, 255);
+  padding: 8px 30px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.buy-button:hover {
+  background-color: rgb(255, 193, 7);
+  color: rgb(20, 20, 20);
+}
+
+.product-box img:hover {
+  opacity: 0.8;
+}
+
+.product-box:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+#team {
+  padding: 60px 40px;
+}
+
+#team h2 {
+  text-align: center;
+  margin: 0 0 30px 0;
+  font-size: 32px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.team-box {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(220, 220, 220);
+  border-radius: 8px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.team-box h3 {
+  margin: 0 0 8px 0;
+  font-size: 22px;
+}
+
+.team-box p {
+  margin: 0;
+  color: rgb(200, 30, 30);
+  font-weight: bold;
+}
+
+#product {
+  display: flex;
+  gap: 40px;
+  padding: 50px 40px;
+}
+
+#product-image {
+  flex: 1;
+}
+
+#product-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#product-details {
+  flex: 1;
+}
+
+#product-details h2 {
+  margin: 0 0 10px 0;
+  font-size: 36px;
+}
+
+#price {
+  margin: 0 0 20px 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: rgb(200, 30, 30);
+}
+
+#description {
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+}
+
+#product-details h3 {
+  margin: 0 0 10px 0;
+}
+
+#product-details ul {
+  margin: 0 0 25px 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.size-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.size-box {
+  border: 1px solid rgb(150, 150, 150);
+  border-radius: 5px;
+  padding: 10px 18px;
+  background-color: rgb(255, 255, 255);
+}
+
+#buy-button {
+  background-color: rgb(20, 20, 20);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 5px;
+  padding: 14px 50px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#buy-button:hover {
+  background-color: rgb(255, 193, 7);
+  color: rgb(20, 20, 20);
+}
+
+footer {
+  background-color: rgb(20, 20, 20);
+  color: rgb(200, 200, 200);
+  padding: 30px 40px;
+  text-align: center;
+}
+
+footer p {
+  margin: 0 0 8px 0;
+}
+
+#footer-brand {
+  font-size: 14px;
+  color: rgb(150, 150, 150);
+  margin: 0;
+}
